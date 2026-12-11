@@ -1,78 +1,120 @@
-# TechNews — Final Project
+<div align="center">
 
-A classroom news website built with **CodeIgniter 4**, **PHP**, **MariaDB/MySQL**, and **XAMPP**. TechNews presents technology and science stories in an editorial newspaper-style layout.
+# 📰 TechNews
 
-## Student
+### The journal of what comes next
 
-- **Name:** Maithrayi M S
-- **Registration number:** 24UG00360
-- **Project:** TechNews news application (final project)
+<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=23&pause=1100&color=E34B16&center=true&vCenter=true&width=720&lines=Curious+minds.+Clear+reporting.;Technology.+Science.+Ideas+that+matter.;A+CodeIgniter+4+news+experience." alt="Animated TechNews tagline" /></a>
 
-## Features
+<br>
 
-- Front page with a cover story and latest articles
-- Six sections: Artificial Intelligence, Cybersecurity, Gadgets, Health Tech, Science, and Technology
-- Article pages with images, author names, and image descriptions
-- Search across articles
-- Editor sign-in and an article management workspace
-- Article creation/editing and image upload validation
-- Reader comments with validation and moderation before publication
-- SQL scripts for fresh installation and existing database updates
-- Responsive editorial theme
+![CodeIgniter 4](https://img.shields.io/badge/CodeIgniter-4-E34B16?style=for-the-badge&logo=codeigniter&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-8.2%2B-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-MariaDB-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![XAMPP](https://img.shields.io/badge/Local%20server-XAMPP-FB7A24?style=for-the-badge&logo=apachefriends&logoColor=white)
 
-## Project files
+**A classroom news website built with CodeIgniter 4, PHP, and MySQL/MariaDB.**
+TechNews brings technology and science reporting into a polished, newspaper-style digital edition.
 
-The project source, SQL scripts, and article artwork are in **[technews-source.zip](technews-source.zip)**. Download the archive and extract its contents into `C:\xampp\htdocs\NewsAppCI`. It contains the project folders directly (`app/`, `database/`, `public/`, and `tests/`).
+[Explore the source](technews-source.zip) · [Read the setup guide](#-run-it-locally) · [Browse the features](#-inside-this-edition)
 
-## Requirements
+</div>
+
+---
+
+## 🎓 Project details
+
+| | |
+|---|---|
+| **Student** | Maithrayi M S |
+| **Registration number** | `24UG00360` |
+| **Project** | TechNews news application — Final Project |
+| **Framework** | CodeIgniter 4 |
+| **Database** | MySQL / MariaDB |
+| **Local environment** | XAMPP |
+
+## ✨ Inside this edition
+
+- **Front page** with a featured cover story and latest developments
+- **Six news desks:** Artificial Intelligence, Cybersecurity, Gadgets, Health Tech, Science, and Technology
+- **Illustrated stories** with article images, authors, and image descriptions
+- **Story search** across the news archive
+- **Editor workspace** for creating, editing, and managing articles
+- **Image upload validation** to keep editorial uploads controlled
+- **Reader comments** with validation and editor moderation before publication
+- **Responsive newspaper theme** for desktop and mobile screens
+- **Database scripts** for a fresh installation or an existing database
+
+## 🚀 Run it locally
+
+### What you need
 
 - XAMPP with Apache, MySQL/MariaDB, and PHP 8.2 or later
 - Composer
 - A modern web browser
 
-## Install locally with XAMPP
+### Setup
 
-1. Download and extract `technews-source.zip` into `C:\xampp\htdocs\NewsAppCI`.
+1. Download [`technews-source.zip`](technews-source.zip) and extract it to `C:/xampp/htdocs/NewsAppCI`. The archive contains the project folders directly: `app/`, `database/`, `public/`, and `tests/`.
 2. Start **Apache** and **MySQL** in the XAMPP Control Panel.
-3. In PowerShell, from the project folder, install dependencies and create the local environment file:
+3. Open PowerShell and prepare dependencies and the local environment file:
 
    ```powershell
-   cd C:\xampp\htdocs\NewsAppCI
+   cd C:/xampp/htdocs/NewsAppCI
    composer install
    Copy-Item .env.example .env
    ```
 
-4. Open phpMyAdmin at `http://localhost/phpmyadmin`, create/select the `technews` database, then import `database/technews.sql`.
-5. If your MySQL root account has a password, update `database.default.password` in `.env`. The default XAMPP example uses `root` with a blank password.
-6. Open the website at [http://localhost/NewsAppCI/public/index.php](http://localhost/NewsAppCI/public/index.php).
+4. In [phpMyAdmin](http://localhost/phpmyadmin), create or select a database named `technews`, then import `database/technews.sql`.
+5. If the MySQL `root` account has a password, set `database.default.password` in `.env`. A standard XAMPP setup uses `root` with a blank password.
+6. Visit **[http://localhost/NewsAppCI/public/index.php](http://localhost/NewsAppCI/public/index.php)**.
 
-The real `.env` file, Composer dependencies, and runtime logs are not included. The sample article images are included in the source archive.
+The real `.env` file, Composer dependencies, and runtime logs are intentionally excluded. Sample article artwork is included in the archive.
 
-## Local editor demo account
+## 🧑‍💻 Local editor demo
 
-- **Email:** `admin@technews.local`
-- **Password:** `TechNews@123`
+| Field | Value |
+|---|---|
+| Email | `admin@technews.local` |
+| Password | `TechNews@123` |
 
-This is a classroom-only local demo account. Change or remove it before deploying the app to any public server.
+This account is for a local classroom demo. Change or remove it before deploying the app to a public server.
 
-## Main routes
+## 🗺️ Main routes
 
-- `/` — front page
-- `/category/{section}` — section page
-- `/article/{id}` — article detail
-- `/search` — article search
-- `/login` — editor login
-- `/admin/articles` — editor article list (login required)
-- `/admin/comments` — comment moderation (login required)
+| Route | Page |
+|---|---|
+| `/` | Front page |
+| `/category/{section}` | News section |
+| `/article/{id}` | Story details |
+| `/search` | Search stories |
+| `/login` | Editor sign-in |
+| `/admin/articles` | Article workspace — sign-in required |
+| `/admin/comments` | Comment moderation — sign-in required |
 
-With the XAMPP setup above, routes include `/NewsAppCI/public/index.php` as the application base path.
+With the XAMPP URL above, add `/NewsAppCI/public/index.php` before these routes.
 
-## Database scripts
+## 🗃️ Database scripts
 
-- `database/technews.sql` — fresh database schema and starter content
-- `database/migrate_editor_comments.sql` — update an existing database for article metadata and comment moderation
-- `database/update_categories.sql` — update the section list
+| File | Purpose |
+|---|---|
+| `database/technews.sql` | Fresh schema and starter content |
+| `database/migrate_editor_comments.sql` | Add article metadata and comment moderation to an existing database |
+| `database/update_categories.sql` | Update the news sections |
 
-## Hosting note
+## 📦 Project archive
 
-GitHub stores and displays this source code; GitHub Pages does not run this PHP/MySQL application. To make the interactive site publicly accessible, deploy it to a PHP hosting service with a MySQL database and configure its environment there.
+The GitHub repository includes the complete application in **[`technews-source.zip`](technews-source.zip)**. Download the ZIP and extract it to explore the CodeIgniter app, database scripts, article artwork, and tests. The public repository also includes this README and the top-level project files.
+
+## 🌐 Hosting
+
+GitHub is hosting the source code. **GitHub Pages cannot run a PHP/MySQL application.** To make the interactive website available on the public web, deploy it to a PHP hosting service with a MySQL database and configure the environment there.
+
+---
+
+<div align="center">
+
+**TechNews** · Curious minds. Clear reporting.  
+*A student final project by Maithrayi M S · 24UG00360*
+
+</div>
