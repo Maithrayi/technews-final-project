@@ -1,30 +1,28 @@
 <div align="center">
 
-<sub>INDEPENDENT TECHNOLOGY &amp; SCIENCE REPORTING &nbsp;·&nbsp; DIGITAL EDITION &nbsp;·&nbsp; VOL. 01</sub>
-
-# TECHNEWS
-
-<sub>CURIOUS MINDS. CLEAR REPORTING. &nbsp; | &nbsp; IDEAS, EXPLAINED. STORIES, CONSIDERED.</sub>
+# 📰 TechNews
 
 ### The journal of what comes next
 
-<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=20&pause=1300&color=A6382A&center=true&vCenter=true&width=700&lines=Curious+minds.+Clear+reporting.;Ideas%2C+explained.+Stories%2C+considered.;The+journal+of+what+comes+next." alt="Animated TechNews newspaper tagline" /></a>
+<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=23&pause=1100&color=E34B16&center=true&vCenter=true&width=720&lines=Curious+minds.+Clear+reporting.;Technology.+Science.+Ideas+that+matter.;A+CodeIgniter+4+news+experience." alt="Animated TechNews tagline" /></a>
 
----
+<br>
 
-**FRONT PAGE** &nbsp; · &nbsp; **ALL SECTIONS** &nbsp; · &nbsp; **SEARCH STORIES**
+![CodeIgniter 4](https://img.shields.io/badge/CodeIgniter-4-E34B16?style=for-the-badge&logo=codeigniter&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-8.2%2B-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-MariaDB-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![XAMPP](https://img.shields.io/badge/Local%20server-XAMPP-FB7A24?style=for-the-badge&logo=apachefriends&logoColor=white)
 
-Artificial Intelligence &nbsp; · &nbsp; Cybersecurity &nbsp; · &nbsp; Gadgets &nbsp; · &nbsp; Health Tech &nbsp; · &nbsp; Science &nbsp; · &nbsp; Technology
+**A classroom news website built with CodeIgniter 4, PHP, and MySQL/MariaDB.**
+TechNews brings technology and science reporting into a polished, newspaper-style digital edition.
 
-**A CodeIgniter 4 student news project** &nbsp; · &nbsp; PHP &nbsp; · &nbsp; MySQL / MariaDB &nbsp; · &nbsp; XAMPP
-
-[Explore the source](technews-source.zip) &nbsp; · &nbsp; [Run it locally](#run-it-locally) &nbsp; · &nbsp; [Browse this edition](#inside-this-edition)
+[Explore the source](technews-source.zip) · [Read the setup guide](#-run-it-locally) · [Browse the features](#-inside-this-edition)
 
 </div>
 
 ---
 
-## PROJECT DETAILS
+## 🎓 Project details
 
 | | |
 |---|---|
@@ -35,7 +33,7 @@ Artificial Intelligence &nbsp; · &nbsp; Cybersecurity &nbsp; · &nbsp; Gadgets 
 | **Database** | MySQL / MariaDB |
 | **Local environment** | XAMPP |
 
-## INSIDE THIS EDITION
+## ✨ Inside this edition
 
 - **Front page** with a featured cover story and latest developments
 - **Six news desks:** Artificial Intelligence, Cybersecurity, Gadgets, Health Tech, Science, and Technology
@@ -47,7 +45,7 @@ Artificial Intelligence &nbsp; · &nbsp; Cybersecurity &nbsp; · &nbsp; Gadgets 
 - **Responsive newspaper theme** for desktop and mobile screens
 - **Database scripts** for a fresh installation or an existing database
 
-## RUN IT LOCALLY
+## 🚀 Run it locally
 
 ### What you need
 
@@ -73,7 +71,7 @@ Artificial Intelligence &nbsp; · &nbsp; Cybersecurity &nbsp; · &nbsp; Gadgets 
 
 The real `.env` file, Composer dependencies, and runtime logs are intentionally excluded. Sample article artwork is included in the archive.
 
-## LOCAL EDITOR DEMO
+## 🧑‍💻 Local editor demo
 
 | Field | Value |
 |---|---|
@@ -82,7 +80,7 @@ The real `.env` file, Composer dependencies, and runtime logs are intentionally 
 
 This account is for a local classroom demo. Change or remove it before deploying the app to a public server.
 
-## MAIN ROUTES
+## 🗺️ Main routes
 
 | Route | Page |
 |---|---|
@@ -96,7 +94,7 @@ This account is for a local classroom demo. Change or remove it before deploying
 
 With the XAMPP URL above, add `/NewsAppCI/public/index.php` before these routes.
 
-## DATABASE SCRIPTS
+## 🗃️ Database scripts
 
 | File | Purpose |
 |---|---|
@@ -104,11 +102,11 @@ With the XAMPP URL above, add `/NewsAppCI/public/index.php` before these routes.
 | `database/migrate_editor_comments.sql` | Add article metadata and comment moderation to an existing database |
 | `database/update_categories.sql` | Update the news sections |
 
-## PROJECT ARCHIVE
+## 📦 Project archive
 
 The GitHub repository includes the complete application in **[`technews-source.zip`](technews-source.zip)**. Download the ZIP and extract it to explore the CodeIgniter app, database scripts, article artwork, and tests. The public repository also includes this README and the top-level project files.
 
-## HOSTING
+## 🌐 Hosting
 
 GitHub is hosting the source code. **GitHub Pages cannot run a PHP/MySQL application.** To make the interactive website available on the public web, deploy it to a PHP hosting service with a MySQL database and configure the environment there.
 
@@ -116,7 +114,7 @@ GitHub is hosting the source code. **GitHub Pages cannot run a PHP/MySQL applica
 
 <div align="center">
 
-**TECHNEWS** · THE JOURNAL OF WHAT COMES NEXT.  
+**TechNews** · Curious minds. Clear reporting.  
 *A student final project by Maithrayi M S · 24UG00360*
 
 </div>
